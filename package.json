@@ -2,7 +2,7 @@
   "name": "sovereign-machine",
   "displayName": "Sovereign Machine",
   "description": "Inspiração no mundo cyberpunk com detalhes minimalistas.",
-  "version": "0.0.26",
+  "version": "0.0.27",
   "engines": {
     "vscode": "^1.108.1"
   },
@@ -27,14 +27,14 @@
         "path": "./themes/Blood_Moon_Light_pack.json"
       },
       {
-        "label": "Sovereign Machine Blood Ruby Moon Pack",
+        "label": "Sovereign Machine Blood Carmine Moon Pack",
         "uiTheme": "vs-dark",
-        "path": "./themes/Blood_Ruby_Moon_pack.json"
+        "path": "./themes/Blood_Carmine_Moon_pack.json"
       },
       {
-        "label": "Sovereign Machine Blood Ruby Moon Light Pack",
+        "label": "Sovereign Machine Blood Carmine Moon Light Pack",
         "uiTheme": "vs",
-        "path": "./themes/Blood_Ruby_Moon_Light_pack.json"
+        "path": "./themes/Blood_Carmine_Moon_Light_pack.json"
       },
       {
         "label": "Sovereign Machine Blood Sun Pack",
@@ -47,14 +47,14 @@
         "path": "./themes/Onyx_Crimson_pack.json"
       },
       {
-        "label": "Sovereign Machine Ruby Sun Pack",
+        "label": "Sovereign Machine Carmine Sun Pack",
         "uiTheme": "vs-dark",
-        "path": "./themes/Ruby_Sun_pack.json"
+        "path": "./themes/Carmine_Sun_pack.json"
       },
       {
-        "label": "Sovereign Machine Onyx Ruby Pack",
+        "label": "Sovereign Machine Onyx Carmine Pack",
         "uiTheme": "vs",
-        "path": "./themes/Onyx_Ruby_pack.json"
+        "path": "./themes/Onyx_Carmine_pack.json"
       },
       {
         "label": "Sovereign Machine Ultraviolet Pack",
@@ -75,6 +75,11 @@
         "label": "Sovereign Machine Kiroshi Red Pack",
         "uiTheme": "vs-dark",
         "path": "./themes/Kiroshi_Red_Pack.json"
+      },
+      {
+        "label": "Sovereign Machine Kill Switch Pack",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Kill_Switch_Pack.json"
       },
       {
         "label": "Sovereign Machine Violet Sun Pack",
